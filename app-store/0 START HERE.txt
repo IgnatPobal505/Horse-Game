@@ -1,0 +1,12 @@
+HORSE GAME
+
+Open README.md for links to all screenshots, artwork and the iPhone trailer.
+
+1 FREE WAY.txt          Run the browser or offline game
+2 APP STORE.txt         Build, test and prepare the iPhone and iPad version
+3 APP STORE WORDS.txt   Name, subtitle, description, keywords and review notes
+4 credits.txt           Model, audio and code credits
+
+The iOS project is in ../ios. The website is in ../web. The standalone version is in ../offline.
+
+The app has not been submitted to Apple. Test the native build, review the listing and complete the contact information first. Keep signing credentials and private review contacts out of this repository.
