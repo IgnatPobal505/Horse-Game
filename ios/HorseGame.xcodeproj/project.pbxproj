@@ -1,0 +1,132 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+/* Begin PBXBuildFile section */
+		A1B2C3D4E5F6000000000064 /* HorseGameApp.swift */ = {isa = PBXBuildFile; fileRef = A1B2C3D4E5F600000000000A; };
+		A1B2C3D4E5F6000000000065 /* GameView.swift */ = {isa = PBXBuildFile; fileRef = A1B2C3D4E5F600000000000B; };
+		A1B2C3D4E5F6000000000066 /* GameFiles.swift */ = {isa = PBXBuildFile; fileRef = A1B2C3D4E5F600000000000C; };
+		A1B2C3D4E5F6000000000067 /* Assets.xcassets */ = {isa = PBXBuildFile; fileRef = A1B2C3D4E5F600000000000D; };
+		A1B2C3D4E5F6000000000068 /* PrivacyInfo.xcprivacy */ = {isa = PBXBuildFile; fileRef = A1B2C3D4E5F600000000000E; };
+		A1B2C3D4E5F6000000000069 /* game */ = {isa = PBXBuildFile; fileRef = A1B2C3D4E5F600000000000F; };
+/* End PBXBuildFile section */
+/* Begin PBXFileReference section */
+		A1B2C3D4E5F6000000000001 /* HorseGame.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = HorseGame.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A1B2C3D4E5F600000000000A /* HorseGameApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HorseGameApp.swift; sourceTree = "<group>"; };
+		A1B2C3D4E5F600000000000B /* GameView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameView.swift; sourceTree = "<group>"; };
+		A1B2C3D4E5F600000000000C /* GameFiles.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameFiles.swift; sourceTree = "<group>"; };
+		A1B2C3D4E5F600000000000D /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		A1B2C3D4E5F600000000000E /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		A1B2C3D4E5F600000000000F /* game */ = {isa = PBXFileReference; lastKnownFileType = folder; path = game; sourceTree = "<group>"; };
+		A1B2C3D4E5F6000000000010 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+/* Begin PBXFrameworksBuildPhase section */
+		A1B2C3D4E5F600000000001E /* Frameworks */ = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (
+			); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXFrameworksBuildPhase section */
+/* Begin PBXGroup section */
+		A1B2C3D4E5F6000000000028 = {isa = PBXGroup; children = (A1B2C3D4E5F6000000000029, A1B2C3D4E5F600000000002A, ); sourceTree = "<group>"; };
+		A1B2C3D4E5F6000000000029 /* HorseGame */ = {isa = PBXGroup; children = (A1B2C3D4E5F600000000000A, A1B2C3D4E5F600000000000B, A1B2C3D4E5F600000000000C, A1B2C3D4E5F600000000000D, A1B2C3D4E5F600000000000E, A1B2C3D4E5F600000000000F, A1B2C3D4E5F6000000000010, ); path = HorseGame; sourceTree = "<group>"; };
+		A1B2C3D4E5F600000000002A /* Products */ = {isa = PBXGroup; children = (A1B2C3D4E5F6000000000001, ); name = Products; sourceTree = "<group>"; };
+/* End PBXGroup section */
+/* Begin PBXNativeTarget section */
+		A1B2C3D4E5F6000000000032 /* HorseGame */ = {isa = PBXNativeTarget; buildConfigurationList = A1B2C3D4E5F600000000003D; buildPhases = (A1B2C3D4E5F600000000001F, A1B2C3D4E5F600000000001E, A1B2C3D4E5F6000000000020, ); buildRules = ( ); dependencies = ( ); name = HorseGame; productName = HorseGame; productReference = A1B2C3D4E5F6000000000001; productType = "com.apple.product-type.application"; };
+/* End PBXNativeTarget section */
+/* Begin PBXProject section */
+		A1B2C3D4E5F6000000000033 /* Project object */ = {isa = PBXProject; attributes = {BuildIndependentTargetsInParallel = 1; LastSwiftUpdateCheck = 2600; LastUpgradeCheck = 2600; TargetAttributes = {A1B2C3D4E5F6000000000032 = {CreatedOnToolsVersion = 26.0; }; }; }; buildConfigurationList = A1B2C3D4E5F600000000003C; compatibilityVersion = "Xcode 14.0"; developmentRegion = en; hasScannedForEncodings = 0; knownRegions = (en, Base, ); mainGroup = A1B2C3D4E5F6000000000028; productRefGroup = A1B2C3D4E5F600000000002A; projectDirPath = ""; projectRoot = ""; targets = (A1B2C3D4E5F6000000000032, ); };
+/* End PBXProject section */
+/* Begin PBXResourcesBuildPhase section */
+		A1B2C3D4E5F6000000000020 /* Resources */ = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (
+				A1B2C3D4E5F6000000000067,
+				A1B2C3D4E5F6000000000068,
+				A1B2C3D4E5F6000000000069,
+			); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXResourcesBuildPhase section */
+/* Begin PBXSourcesBuildPhase section */
+		A1B2C3D4E5F600000000001F /* Sources */ = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (
+				A1B2C3D4E5F6000000000064,
+				A1B2C3D4E5F6000000000065,
+				A1B2C3D4E5F6000000000066,
+			); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXSourcesBuildPhase section */
+/* Begin XCBuildConfiguration section */
+		A1B2C3D4E5F6000000000046 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		A1B2C3D4E5F6000000000047 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		A1B2C3D4E5F6000000000048 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = HorseGame/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.horsegame.wolfrun;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		A1B2C3D4E5F6000000000049 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = HorseGame/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.horsegame.wolfrun;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+/* Begin XCConfigurationList section */
+		A1B2C3D4E5F600000000003C = {isa = XCConfigurationList; buildConfigurations = (A1B2C3D4E5F6000000000046, A1B2C3D4E5F6000000000047, ); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		A1B2C3D4E5F600000000003D = {isa = XCConfigurationList; buildConfigurations = (A1B2C3D4E5F6000000000048, A1B2C3D4E5F6000000000049, ); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+/* End XCConfigurationList section */
+	};
+	rootObject = A1B2C3D4E5F6000000000033 /* Project object */;
+}
