@@ -1,6 +1,6 @@
-# Ocean update · 29 December 2026
+# Horse Game 1.0 · First version
 
-The source for this release is the afternoon **Horse Game GitHub.zip** export. Its [change log](CHANGELOG.md) starts with the Ocean update. The original game logic, page layout, art assets, audio, Three.js files and Swift sources are included unchanged.
+This first version uses the **Horse Game GitHub.zip** export from the afternoon of 29 December 2026. The [development notes](CHANGELOG.md) record the work leading up to version 1.0. The original game logic, page layout, art assets, audio, Three.js files and Swift sources are included unchanged.
 
 | File | SHA-256 |
 | --- | --- |
@@ -12,16 +12,16 @@ The source for this release is the afternoon **Horse Game GitHub.zip** export. I
 
 The repository includes the Xcode game resources, website and standalone HTML. The build reads the website templates from [src/web](../src/web/) and writes the existing distribution paths. It checks for service worker support before enabling the offline cache. The help page uses the current Settings menu. The Xcode project uses version 1.0, build 2. Confirm the next available build number with the publisher.
 
-The icon in Xcode and the web icons come from the Ocean export. The [separately supplied icon](../media/imageicon.png), [cover](../media/preview.webp), three previews and [trailer](../media/trailer1.mp4) are in the media folder. Earlier artwork and store images are kept under the two folders named `previous`.
+The icon in Xcode and the web icons come from the same export. The [separately supplied icon](../media/imageicon.png), [cover](../media/preview.webp), three previews and [trailer](../media/trailer1.mp4) are in the media folder. Earlier artwork and store images are kept under the two folders named `previous`.
 
 ## Verification
 
 A separate build of the original export produced byte-identical iOS game resources and standalone HTML. The web game embeds the same JavaScript. The Swift files passed a syntax check and the project and property lists passed format checks.
 
-In a Mac WebKit test window, the local website, single HTML file and iOS game resources each opened **Explore → The ranch → The ocean → Ride** and displayed **The coast** with frames advancing. The iOS resource test used a temporary WebKit host with a simulated save bridge.
+In a Mac WebKit test window, the local website, single HTML file and iOS game resources each started a ride in **Explore** with frames advancing. The iOS resource test used a temporary WebKit host with a simulated save bridge.
 
 These checks cover loading and starting a ride. The [export’s playtest report](TESTS.md) describes separate tests. The native Xcode build, real-device performance, saves, sound, haptics, photo sharing and signing still need device testing. See [known issues](KNOWN_BUGS.md) and the [release checklist](../app-store/2%20APP%20STORE.txt).
 
-## Checking later updates
+## Checking a new build
 
 From the project root run `python3 build.py` and inspect `git status --short`. On an unchanged checkout, the generated files should stay identical. After edits, review and commit the source and its rebuilt versions together.

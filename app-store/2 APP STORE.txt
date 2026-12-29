@@ -7,7 +7,7 @@ The project uses version 1.0, build 2. Its minimum deployment target is iOS 16.
 The default bundle ID is com.horsegame.wolfrun. Check its availability and select the correct signing team. Match the ID in App Store Connect.
 
 DEVICE TESTS
-[ ] In Explore tap The ranch, choose The ocean and start a ride. Check the beach, map and return to the menu.
+[ ] In Explore choose a starting location and start a ride. Check the map and return to the menu.
 [ ] Try Story, Train jump, the steam train and horse care.
 [ ] Launch in airplane mode and complete Practice.
 [ ] Test steering, jumping, ducking, galloping and looking back.

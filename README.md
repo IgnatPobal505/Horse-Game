@@ -2,15 +2,21 @@
 
 ![Horse Game • You and Your Fine Horse](media/preview.webp)
 
-Ride from the ranch to the ocean. Take a steam train across the plains, outrun wolves in the snow or spend a quiet evening brushing your horse. Follow the story through **60 chapters** or explore the five lands at your own pace.
+Someone untied your rope. Now you’re alone in the snow with Grandpa’s horse, and the ranch is in danger. Can you find out who did it and save your home?
 
 **[Download the offline game](https://github.com/IgnatPobal505/Horse-Game/raw/refs/heads/main/offline/Horse%20Game.html)** · [Watch or download the trailer](https://github.com/IgnatPobal505/Horse-Game/raw/refs/heads/main/media/trailer1.mp4) · [iPhone and iPad project](ios/) · [App Store kit](app-store/)
 
-## The Ocean update
+## Choose your ride
 
-Choose **Explore**. Tap the current starting place above **Ride** (initially **The ranch**), choose **The ocean**, then tap **Ride**. Walk into the shallows or follow the shore to the pier.
+**Story** follows you and your horse through **60 chapters** in three books. Solve the mystery of the rope, reopen Grandpa’s road over Silver Pass and lead the last wild herd home.
 
-[What changed](docs/CHANGELOG.md) · [Rides, games and horse care](docs/FEATURES.md) · [Known issues](docs/KNOWN_BUGS.md)
+In **Explore**, roam five lands at your own pace. Board a steam train, look for wildlife and see if you can find all 12 golden horseshoes.
+
+In **Games**, race other riders, jump between train wagons or try a quiet ride. Start with **Practice** to learn the controls.
+
+Choose **Care** on the main menu to stroke your horse, brush his coat and feed him a treat.
+
+[Version 1.0](docs/RELEASE.md) · [Rides, games and horse care](docs/FEATURES.md) · [Known issues](docs/KNOWN_BUGS.md)
 
 <p align="center">
   <img alt="Exploring the green valley" src="media/thumbnail.webp" width="26%">

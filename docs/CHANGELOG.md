@@ -1,5 +1,8 @@
-# What changed
-## The ocean update (29 December 2026, afternoon)
+# Horse Game 1.0 development notes
+
+These entries describe work on the first version of Horse Game.
+
+## World, rider and controls (29 December 2026, afternoon)
 - The map has a real end: a beach and an ocean. Waves that break, foam, clear shallow water, wet sand, a low evening sun, a pier, a boat and a small house. The horse can walk into the water. "The ocean" is a new place in Explore and on the map.
 - The hills go on to the sides. No cut edge, no cliff into nowhere.
 - Trees, hills, buildings and bison do not pop in any more. In Explore the land was switched on only about 110 m in front of the horse. Now it reaches into the mist, in every direction you look. What the camera cannot see is not drawn.
@@ -13,7 +16,7 @@
 - After a fall the rider stays in the picture on an upright phone.
 - Back at the ranch the horse stands still. Before his legs could stay in the gallop when you left a ride quickly.
 - Night patrol counts every lamp. "Your first record!" the first time in Apple Rush. Calmer puddles.
-## The realism update (29 December 2026)
+## Riding and horse care (29 December 2026)
 ### Falls
 - In Explore and the free rides you can crash at a gallop. Five different falls: over the head, to the side, backwards, a trip, a slip. Real weight, rolling and sliding, dust or snow. Nobody gets hurt.
 - One button, "Get up": he stands up, puts his hat on, knocks off the dust, walks to his horse and gets on. The horse comes back by himself. Press again to skip the dust.
@@ -39,7 +42,7 @@
 - The hollow giant tree is solid, only its opening is free, also for the camera and the wild horses. Getting stuck at the ranch post. Messages, rings and titles over the pause page. Photos show the animal clearly: the camera looks for a free view past rocks, trees and plants, and the score follows how good the photo is. The horse stays in the picture in Wild pictures. No "New record!" when you did not make it. Snow on wild horses in green lands. The fox at a steep edge. Wolves running on the spot at the gate, two wolves that vanished there, a wolf that vanished at a cave.
 - Beat the train has the same camera as every other ride.
 - The picture quality no longer stays low after one slow moment. The train no longer goes through your horse.
-## The night update (28 to 29 December 2026)
+## Train, story and activities (28 to 29 December 2026)
 ### The train
 - A steam train with seven parts: engine with turning wheels and rods, coal wagon, mail wagon, two passenger wagons, an open wagon and a red wagon at the end. Smoke, steam, a headlight, lit windows at night, a whistle and a bell.
 - Three stations: Red Rock, Prairie and Ranch. The train stops there. You can ride onto the open wagon with your horse, look at the land from different sides, sleep until the next stop, and get off.

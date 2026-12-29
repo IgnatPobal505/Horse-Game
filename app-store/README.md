@@ -11,7 +11,7 @@
 | App icon used in Xcode | [PNG](icon%20and%20banner/icon%201024.png) | 1024 × 1024 |
 | Alternate artwork | [PNG](../media/imageicon.png) | 1024 × 1024 |
 | Wide cover | [WebP](icon%20and%20banner/preview.webp) | 1568 × 613 |
-| Link image from the Ocean update | [JPEG](icon%20and%20banner/link%20picture%201200x630.jpg) | 1200 × 630 |
+| Link preview | [JPEG](icon%20and%20banner/link%20picture%201200x630.jpg) | 1200 × 630 |
 | Portrait trailer | [Download MP4](https://github.com/IgnatPobal505/Horse-Game/raw/refs/heads/main/media/trailer1.mp4) | 886 × 1920, 30 fps, about 28 seconds |
 
 ## Gameplay previews
@@ -29,4 +29,4 @@ These three small WebP previews are for sharing. Capture fresh, full-resolution 
 
 ## Earlier material
 
-The [archive](previous/) holds the earlier icon, banner, trailer and 30 screenshots for [large iPhone](previous/iPhone_large_1320x2868/), [iPhone](previous/iPhone_1179x2556/) and [iPad](previous/iPad_2064x2752/). Those images show an earlier release.
+The [archive](previous/) holds the earlier icon, banner, trailer and 30 screenshots for [large iPhone](previous/iPhone_large_1320x2868/), [iPhone](previous/iPhone_1179x2556/) and [iPad](previous/iPad_2064x2752/). Those images came from a development build.
