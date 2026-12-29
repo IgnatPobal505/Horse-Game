@@ -1,6 +1,6 @@
 HORSE GAME
 
-Open README.md for links to all screenshots, artwork and the iPhone trailer.
+Open README.md for current artwork, previews and the iPhone trailer. The previous folder contains earlier promotional materials.
 
 1 FREE WAY.txt          Run the browser or offline game
 2 APP STORE.txt         Build, test and prepare the iPhone and iPad version

@@ -7,10 +7,10 @@ python3 -m http.server 8000 --bind 127.0.0.1 --directory web
 
 Open http://localhost:8000/ and wait for Ride to appear.
 
-For a hosted version, deploy the contents of ../web together to an HTTPS static site. Keep the file names and relative paths intact. The start page is index.html. The offline cache is defined in sw.js. Update its cache name when publishing new files.
+For a hosted version, deploy the contents of ../web together to an HTTPS static site. Keep the file names and relative paths intact. The start page is index.html. The offline cache is defined in sw.js. Run python3 build.py from the repository root to regenerate the cache and all three game versions after editing the sources.
 
 Open the site on a phone. Add it to the home screen and let the game load fully before testing offline.
 
-For a slow device, open Horse and goals, choose Settings and set Picture to smooth. For missing audio, check the sound button and the device’s silent switch.
+For a slow device, open Settings and select a lower picture quality. For missing audio, check the sound button and the device’s silent switch.
 
 The privacy and support pages are templates. Replace the contact placeholders before using them as public support pages.

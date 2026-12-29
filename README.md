@@ -1,35 +1,56 @@
 # Horse Game
 
-![Horse Game — Outrun the wolves. Get home.](media/horsegamebanner.webp)
+![Horse Game • You and Your Fine Horse](media/preview.webp)
 
-Ride through snowy mountains, leap over fallen trees and collect apples to gallop away from the wolves. Try **Practice** for a ride you can’t lose, explore the **Salt cave**, or race other horses back to the ranch.
+Ride from the ranch to the ocean. Take a steam train across the plains, outrun wolves in the snow or spend a quiet evening brushing your horse. Follow the story through **60 chapters** or explore the five lands at your own pace.
 
-[Download the trailer](https://github.com/IgnatPobal505/Horse-Game/raw/refs/heads/main/media/Horse%20Game.mp4) · [Open the App Store kit](app-store/) · [Download the offline game](https://github.com/IgnatPobal505/Horse-Game/raw/refs/heads/main/offline/Horse%20Game.html)
+**[Download the offline game](https://github.com/IgnatPobal505/Horse-Game/raw/refs/heads/main/offline/Horse%20Game.html)** · [Watch or download the trailer](https://github.com/IgnatPobal505/Horse-Game/raw/refs/heads/main/media/trailer1.mp4) · [iPhone and iPad project](ios/) · [App Store kit](app-store/)
 
-## Find the files
+## The Ocean update
 
-| Folder | What’s inside |
+Choose **Explore**. Tap the current starting place above **Ride** (initially **The ranch**), choose **The ocean**, then tap **Ride**. Walk into the shallows or follow the shore to the pier.
+
+[What changed](docs/CHANGELOG.md) · [Rides, games and horse care](docs/FEATURES.md) · [Known issues](docs/KNOWN_BUGS.md)
+
+<p align="center">
+  <img alt="Exploring the green valley" src="media/thumbnail.webp" width="26%">
+  <img alt="Jumping between train wagons" src="media/thumbnail2.webp" width="26%">
+  <img alt="Looking back at the wolves" src="media/thumbnail3.webp" width="26%">
+</p>
+
+## Play
+
+**iPhone and iPad** — Download and extract the [repository ZIP](https://github.com/IgnatPobal505/Horse-Game/archive/refs/heads/main.zip) or clone this repository. Open [HorseGame.xcodeproj](ios/HorseGame.xcodeproj) in Xcode. The game is already bundled. Choose an iOS 16 or newer simulator and press **Run**. For a physical device, choose the signing team under **Signing & Capabilities**. The [release checklist](app-store/2%20APP%20STORE.txt) covers testing and submission.
+
+**Computer** — Save [Horse Game.html](https://github.com/IgnatPobal505/Horse-Game/raw/refs/heads/main/offline/Horse%20Game.html) and open it in a browser. It contains the game, models, textures, music and sounds in a single file.
+
+**Local website** — From the repository root, run `python3 build.py --serve` (Windows `py build.py --serve`). Open [localhost on port 8000](http://localhost:8000/). Use Ctrl+C to stop the server.
+
+| Action | Phone or tablet | Computer |
+| --- | --- | --- |
+| Ride and turn in Explore | Push the stick | W, A, S, D or arrow keys |
+| Steer on a trail | Slide left or right | A or D |
+| Jump | Jump button or tap on a trail | Space |
+| Gallop | Hold the big round button | Hold Shift |
+| Stop in Explore | Stop button | S |
+| Duck on a trail | Swipe down | S |
+| Dismount, mount or get up | Middle button | E |
+| Map in Explore | Map button | M |
+| Pause | Pause button | Escape |
+
+## Edit and rebuild
+
+Edit [the game code](src/game.js) or [the page layout](src/page.html). Run `python3 build.py` with Python 3.8 or newer to regenerate **all three versions**. Commit the source and the regenerated files together. The build replaces the generated folders, so keep changes in the inputs.
+
+| Folder | Contents |
 | --- | --- |
-| [ios](ios/) | iPhone and iPad project, Swift source, app icon, privacy manifest and bundled game |
-| [app-store](app-store/) | Store listing, screenshots, artwork and submission checklist |
-| [media](media/) | [Banner](media/horsegamebanner.webp), [app icon](media/appiconhorsegame.webp) and portrait trailer |
-| [web](web/) | Browser game, 3D models, textures, music, sound effects and offline cache |
-| [offline](offline/) | A single HTML file with the game and all its assets embedded |
+| [src](src/) | Gameplay, interface and [web templates](src/web/) |
+| [assets](assets/) and [vendor](vendor/) | Models, textures, music, sound effects and Three.js |
+| [ios](ios/) | Swift, app icon, privacy manifest and [bundled game](ios/HorseGame/game/) |
+| [web](web/) and [offline](offline/) | Built website and single-file game |
+| [media](media/) | [Cover](media/preview.webp), [alternate icon](media/imageicon.png), gameplay previews and trailer |
+| [app-store](app-store/) | Listing draft, current artwork, release checklist and separate archive of earlier screenshots |
+| [tools/pictures](tools/pictures/) | Original tools used to make the art. The finished assets are included. |
+| [docs](docs/) | [Build notes](docs/RELEASE.md), [export test report](docs/TESTS.md) and [performance notes](docs/PERFORMANCE_REPORT.md) |
 
-## Run the iPhone or iPad app
-
-Open [HorseGame.xcodeproj](ios/HorseGame.xcodeproj) in Xcode. Select an iOS 16 or newer simulator and press **Run**. For a physical device, choose your team under **Signing & Capabilities**.
-
-Slide to steer, tap or swipe up to jump, and swipe down to duck. Collect enough apples to light up **Gallop**. Hold **Look back** to see the wolves.
-
-## Play on a computer
-
-Save [Horse Game.html](https://github.com/IgnatPobal505/Horse-Game/raw/refs/heads/main/offline/Horse%20Game.html) and open the downloaded file in a browser. Steer with the arrow keys, jump with Space, duck with S, and press Enter to gallop.
-
-To run the web version from the repository root, start a local server with `python3 -m http.server 8000 --bind 127.0.0.1 --directory web` and open [localhost:8000](http://localhost:8000/).
-
-## Editing the game
-
-The [iOS game](ios/HorseGame/game/) and [web game](web/) keep separate copies of the assets. Update both copies when changing gameplay. Keep the web page’s manifest and service worker setup specific to the web version. The offline HTML is a separate snapshot.
-
-[Credits](ios/credits.txt) · [Three.js license](ios/LICENSE%20three.js.txt)
+[Credits](CREDITS.md) · [Three.js license](vendor/LICENSE-three.js.txt)

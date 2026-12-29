@@ -1,0 +1,10 @@
+* text=auto
+*.webp binary
+*.png binary
+*.jpg binary
+assets/*.json -diff linguist-generated
+vendor/* linguist-vendored
+*.mp4 binary
+web/* linguist-generated
+ios/HorseGame/game/* linguist-generated
+offline/*.html -diff linguist-generated

@@ -1,11 +1,14 @@
 HORSE GAME FOR IPHONE AND IPAD
 
 PROJECT
+The game files are bundled. After source changes run python3 build.py from the repository root.
 Open ../ios/HorseGame.xcodeproj with Xcode. The target is HorseGame.
-The project starts at version 1.0, build 1. Its minimum deployment target is iOS 16.
+The project uses version 1.0, build 2. Its minimum deployment target is iOS 16.
 The default bundle ID is com.horsegame.wolfrun. Check its availability and select the correct signing team. Match the ID in App Store Connect.
 
 DEVICE TESTS
+[ ] In Explore tap The ranch, choose The ocean and start a ride. Check the beach, map and return to the menu.
+[ ] Try Story, Train jump, the steam train and horse care.
 [ ] Launch in airplane mode and complete Practice.
 [ ] Test steering, jumping, ducking, galloping and looking back.
 [ ] Check sound, music and haptics. Test the silent switch.
@@ -20,7 +23,7 @@ RELEASE
 [ ] Confirm the name, version and bundle ID in App Store Connect.
 [ ] Use 3 APP STORE WORDS.txt for the listing. Confirm the age rating questionnaire, asset rights, privacy details and contact information against the actual release.
 [ ] Publish working support and privacy pages with a public support contact.
-[ ] Use the screenshots for the matching devices and the iPhone preview from this folder. See README.md for the sizes.
+[ ] Capture screenshots of this build. The previous folder is an archive. Check the iPhone trailer against the release.
 [ ] Archive the signed app in Xcode, validate it and upload the build to App Store Connect.
 [ ] Test the uploaded build in TestFlight and fix any remaining issues.
 [ ] Select the tested build and check the listing before submitting it for review.

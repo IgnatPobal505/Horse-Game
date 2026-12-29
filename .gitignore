@@ -9,3 +9,6 @@ DerivedData/
 *.p8
 .env
 .env.*
+__pycache__/
+dist/
+*.pyc
