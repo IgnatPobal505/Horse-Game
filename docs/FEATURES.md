@@ -15,12 +15,12 @@ Done = made and tested in a computer browser (not on a real phone). Plan = not m
 - Done: one big world, a map, 12 golden horseshoes, landmarks, people with small errands, a train you can ride on, a work board with four jobs, a black horse, camps where you rest until morning
 - Plan: people on foot in the towns
 ## Story
-- Done: 60 chapters in three books, scenes, three endings, bosses, four levels of difficulty
+- Done: 60 chapters in three books, a closing scene for each book, bosses and four difficulty levels
 ## Games (26 plus Practice)
 - Races: Horse race, Beat the train, Outlaw race, Barrel racing, Endurance, Grand championship
 - Skill: Train jump, Show jumping, Slalom, Dressage, The smoothest ride, Wild pictures, Apple rush
-- Trail: Ride with a friend, Lost horses, Round up, Mountain mail, Eli's treasure, The bell, Night patrol, Salt cave
+- Trail: Ride with a friend, Lost horses, Round up, Mountain mail, Eli’s treasure, The bell in the fog, Night patrol, Salt cave
 - Rides: Calm ride, Adventure (12), Journey (5), Endless, Ride of the day, Practice
 ## Settings and saving
 - Done: picture quality, 30 pictures a second, sun rays, camera (normal, far, close), camera shake, speed display, sound and music, steering, left hand, hold instead of tapping, vibration, tips
-- Done: saves by itself in two places on the device, three save places, delete things one by one. Works without internet in the app and in "Horse Game.html". No ads, no accounts, no payments.
+- Done: automatic on-device saves, three manual save slots and individual deletion controls. Works without internet in the app and in "Horse Game.html". No ads, no accounts, no payments.

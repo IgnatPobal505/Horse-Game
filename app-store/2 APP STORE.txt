@@ -3,17 +3,18 @@ HORSE GAME FOR IPHONE AND IPAD
 PROJECT
 The game files are bundled. After source changes run python3 build.py from the repository root.
 Open ../ios/HorseGame.xcodeproj with Xcode. The target is HorseGame.
+Check the current upload requirements at https://developer.apple.com/support/upcoming-requirements/
 The project uses version 1.0, build 2. Its minimum deployment target is iOS 16.
 The default bundle ID is com.horsegame.wolfrun. Check its availability and select the correct signing team. Match the ID in App Store Connect.
 
 DEVICE TESTS
-[ ] In Explore choose a starting location and start a ride. Check the map and return to the menu.
-[ ] Try Story, Train jump, the steam train and horse care.
+[ ] In Explore choose a starting location and start a ride. Tap Map, choose Ride on, then return to the menu. On a keyboard, M opens and closes the map.
+[ ] Try Story, Games → Skill → Train jump, the steam train in Explore and the Care menu.
 [ ] Launch in airplane mode and complete Practice.
 [ ] Test steering, jumping, ducking, galloping and looking back.
 [ ] Check sound, music and haptics. Test the silent switch.
 [ ] Test portrait and landscape, including a rotation during a ride.
-[ ] Check that progress, horse names and rider settings survive a restart.
+[ ] Check that progress, horse names and rider settings survive a restart. Also test Story → chapter title → Your saves → Save now, then restart and load that save.
 [ ] Switch apps during a ride and verify pause and resume.
 [ ] Finish the lake, bridge, salt cave and blizzard sequences. Check the menu after a fall.
 [ ] Try photo sharing on an iPhone and an iPad.

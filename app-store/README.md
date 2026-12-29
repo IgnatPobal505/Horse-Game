@@ -22,9 +22,13 @@ These three small WebP previews are for sharing. Capture fresh, full-resolution 
 
 ## Before submitting
 
+Use Xcode 26 or later with an iOS 26 or newer SDK for upload. The game’s deployment target is iOS 16. [Apple’s SDK requirements](https://developer.apple.com/support/upcoming-requirements/requirement-20260428a/)
+
+For portrait captures, examples include 1320 × 2868 for iPhone and 2064 × 2752 for iPad. Check the selected device slots in App Store Connect. [Screenshot specifications](https://developer.apple.com/help/app-store-connect/reference/app-information/screenshot-specifications/) · [Preview specifications](https://developer.apple.com/help/app-store-connect/reference/app-information/app-preview-specifications/)
+
 1. Run the [device checks](2%20APP%20STORE.txt) and confirm the bundle ID, signing team and next available build number.
 2. Review the [store listing](3%20APP%20STORE%20WORDS.txt), content rating, rights and privacy answers with the publisher.
-3. Replace the contact placeholders in the [support](support.html) and [privacy](privacy.html) templates with a public support address. Update [the web templates](../src/web/) too and rebuild. Publish those pages before entering their URLs.
+3. Replace the contact placeholders in the [support](support.html) and [privacy](privacy.html) templates with a public support address. Update [the web templates](../src/web/) too and rebuild. Publish those pages before entering their URLs. [Apple’s support contact guidance](https://developer.apple.com/help/app-store-connect/reference/app-information/platform-version-information/) · [Privacy details](https://developer.apple.com/help/app-store-connect/manage-app-information/manage-app-privacy/)
 4. Test a signed build in TestFlight. Keep signing credentials and personal review details out of Git.
 
 ## Earlier material

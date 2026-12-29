@@ -1,12 +1,12 @@
 # Horse Game 1.0 · First version
 
-This first version uses the **Horse Game GitHub.zip** export from the afternoon of 29 December 2026. The [development notes](CHANGELOG.md) record the work leading up to version 1.0. The original game logic, page layout, art assets, audio, Three.js files and Swift sources are included unchanged.
+This first version uses the **Horse Game GitHub.zip** export from the afternoon of 29 December 2026. The [development notes](CHANGELOG.md) record the work leading up to version 1.0. The original rides, story, art, audio, Three.js library and Swift sources are preserved. The final build fixes the Explore map shortcut and replaces an outdated snowy chase description with a summary of the full game.
 
 | File | SHA-256 |
 | --- | --- |
 | Original source ZIP | `925d0f337d2d5306776c8089655b5c38937cc5a792ab1a859074ff83e2d9d8f1` |
-| [src/game.js](../src/game.js) | `efb0382c82451cd9e7745f6b79718e361e978370f624e72374db707cb96a1bb8` |
-| [src/page.html](../src/page.html) | `84bc003a202d3114fe27b089f0f5bb7f81c5bca3e4b3eac7598883a6502b5455` |
+| [src/game.js](../src/game.js) | `d8e29902091af1efe28157591e20313b04746cf0b23f33fb3a231f55ca0e3adb` |
+| [src/page.html](../src/page.html) | `039b9f9dca75724ca515bb98d6ba336a170746b620944e97db1d4a127f723d61` |
 
 ## Packaging
 
@@ -16,12 +16,21 @@ The icon in Xcode and the web icons come from the same export. The [separately s
 
 ## Verification
 
-A separate build of the original export produced byte-identical iOS game resources and standalone HTML. The web game embeds the same JavaScript. The Swift files passed a syntax check and the project and property lists passed format checks.
+The web, standalone and iOS resources match a clean build of the version 1.0 source. The Swift files passed a syntax check and the project and property lists passed format checks.
 
-In a Mac WebKit test window, the local website, single HTML file and iOS game resources each started a ride in **Explore** with frames advancing. The iOS resource test used a temporary WebKit host with a simulated save bridge.
+The following checks ran in Mac WebKit. The iOS resource test used the game file handler in a temporary host with a simulated save bridge.
 
-These checks cover loading and starting a ride. The [export’s playtest report](TESTS.md) describes separate tests. The native Xcode build, real-device performance, saves, sound, haptics, photo sharing and signing still need device testing. See [known issues](KNOWN_BUGS.md) and the [release checklist](../app-store/2%20APP%20STORE.txt).
+| Area | Result |
+| --- | --- |
+| Explore on all three builds | Started a ride, opened and closed the map with M, then opened it with a simulated touch and chose Ride on. Paused, resumed and returned to the menu. |
+| Story on the website | Started the opening scene. |
+| Offline Train jump | Reached wagon 1 of 44 at tablet window size. |
+| Practice on iOS resources | Reached the first steering exercise. |
+| Care and saves on iOS resources | Switched to Brush and Treats, selected an apple, changed a control setting and created a manual save in the test session. |
+| Games menu | Counted 26 activities plus Practice across four tabs. |
+
+The [export’s playtest report](TESTS.md) describes separate tests, including full chapters. The native Xcode build, real-device performance, saves, sound, haptics, photo sharing and signing still need device testing. See [known issues](KNOWN_BUGS.md) and the [release checklist](../app-store/2%20APP%20STORE.txt).
 
 ## Checking a new build
 
-From the project root run `python3 build.py` and inspect `git status --short`. On an unchanged checkout, the generated files should stay identical. After edits, review and commit the source and its rebuilt versions together.
+Run `python3 tools/check_release.py` from the project root. It rebuilds in a temporary folder and compares each file without changing your checkout. After editing the source, run `python3 build.py`, repeat the check and commit the source and rebuilt versions together.

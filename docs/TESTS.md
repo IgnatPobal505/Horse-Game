@@ -1,5 +1,6 @@
-# What was tested (29 December 2026)
-Everything here was tested with robots and pictures in a test browser on a computer. Nothing was tested on a real iPhone, iPad, Mac or Windows PC. The iPhone project was not built in Xcode. The sounds play without errors, but nobody has listened to them in these tests.
+# Original browser test report (29 December 2026)
+
+These results came with the source export. They cover automated rides and screenshots in a test browser before the final keyboard fix. See the [version 1.0 checks](RELEASE.md) for tests of the packaged files. The original run did not include a native Xcode build, physical device tests or a listening test.
 ## Every ride, from the start to the last page (robot rider)
 | Ride | Result |
 |---|---|

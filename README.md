@@ -12,9 +12,15 @@ Someone untied your rope. Now you’re alone in the snow with Grandpa’s horse,
 
 In **Explore**, roam five lands at your own pace. Board a steam train, look for wildlife and see if you can find all 12 golden horseshoes.
 
-In **Games**, race other riders, jump between train wagons or try a quiet ride. Start with **Practice** to learn the controls.
+In **Games**, pick from 26 activities plus **Practice**. Try **Skill → Train jump** to leap across 44 wagons or **Rides → Calm ride** to set your own pace.
 
-Choose **Care** on the main menu to stroke your horse, brush his coat and feed him a treat.
+Choose **Care** on the main menu to stroke your horse, brush his coat or whistle to him. Try the five treats to find his favourite.
+
+## Your first ride
+
+1. Choose **Games → Rides → Practice**, then tap **Ride** to learn the controls.
+2. To start the adventure, choose **Story → Ride**. The first chapter is **One horse**.
+3. The game saves automatically on your device. To keep a separate save, choose **Story**, tap the chapter title above **Ride**, then choose **Your saves → Save now**. You have three slots.
 
 [Version 1.0](docs/RELEASE.md) · [Rides, games and horse care](docs/FEATURES.md) · [Known issues](docs/KNOWN_BUGS.md)
 
@@ -41,12 +47,15 @@ Choose **Care** on the main menu to stroke your horse, brush his coat and feed h
 | Stop in Explore | Stop button | S |
 | Duck on a trail | Swipe down | S |
 | Dismount, mount or get up | Middle button | E |
-| Map in Explore | Map button | M |
+| Map in Explore | Map, then Ride on | M to open or close |
+| Look back on a trail | Hold Look back | Hold Q |
 | Pause | Pause button | Escape |
 
 ## Edit and rebuild
 
 Edit [the game code](src/game.js) or [the page layout](src/page.html). Run `python3 build.py` with Python 3.8 or newer to regenerate **all three versions**. Commit the source and the regenerated files together. The build replaces the generated folders, so keep changes in the inputs.
+
+Run `python3 tools/check_release.py` before sharing a build. It compares the packaged games to a clean build in a temporary folder and lists any differences.
 
 | Folder | Contents |
 | --- | --- |

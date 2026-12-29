@@ -1,10 +1,8 @@
-# Known problems and things not tested
-## Not tested by me
-- A real iPhone, iPad or Mac. I tested in a browser at phone and tablet sizes, on a computer without a graphics chip.
-- Xcode. The iPhone project was not built. Somebody with a Mac has to do that.
-- Sound. The sounds play without errors, but I cannot hear them.
-- Real speed on a phone. Nobody can promise "no lag" before trying it.
-## Small problems I know
+# Known issues and testing limits
+
+The original browser tests used phone and tablet screen sizes. The [version 1.0 checks](RELEASE.md) also ran in WebKit on a Mac. The native Xcode build, iPhone and iPad performance, sound, vibration and save persistence still need device testing.
+
+## Issues recorded during development
 - The ocean: when you ride far along the beach, the waves near the big rocks go through the rocks. The rider on foot has no splashes.
 - The fox can still touch a rock or a trunk for a moment, about 1 picture in 100.
 - Very near the end of Explore behind the ranch, a hill far away can still appear when you turn round fast.

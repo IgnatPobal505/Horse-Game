@@ -13,7 +13,7 @@ SITE, OFFLINE = ROOT / "web", ROOT / "offline"
 THREE = "three.module.min.js"
 MIME = {".webp": "image/webp", ".json": "application/json"}
 
-HEAD = """<title>Horse Game</title><meta name="description" content="Ride through five lands, jump on a moving train and find your way home. A 3D horse riding game."><meta property="og:title" content="Horse Game"><meta property="og:image" content="banner.jpg"><link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="apple-touch-icon.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Horse Game"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="theme-color" content="#a9bccf">
+HEAD = """<title>Horse Game</title><meta property="og:title" content="Horse Game"><meta property="og:image" content="banner.jpg"><link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="apple-touch-icon.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Horse Game"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="theme-color" content="#a9bccf">
 <script>if('serviceWorker'in navigator&&(location.protocol==='https:'||location.hostname==='localhost'))addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>0))</script>
 """
 
